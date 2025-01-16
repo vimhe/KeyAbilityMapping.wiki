@@ -14,6 +14,7 @@ Welcome to the KeyAbilityMapping wiki!
 1.Create new Input Action IA_AttackB, add it to "IMC_Default", set press key
 
 ![image](https://github.com/user-attachments/assets/7f0695b8-2cb4-412b-b872-98976f06b87f)
+![image](https://github.com/user-attachments/assets/14e355d2-20ce-4096-9a93-025e730887e8)
 
 2. Open DT_CharacterPrototype , add default skill
 
