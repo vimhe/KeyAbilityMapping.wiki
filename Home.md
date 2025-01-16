@@ -16,14 +16,14 @@ Welcome to the KeyAbilityMapping wiki!
 ![image](https://github.com/user-attachments/assets/7f0695b8-2cb4-412b-b872-98976f06b87f)
 ![image](https://github.com/user-attachments/assets/14e355d2-20ce-4096-9a93-025e730887e8)
 
-2. Open DT_CharacterPrototype , add default skill
-
-![image](https://github.com/user-attachments/assets/5f0578e6-ef88-43fc-b90b-8637015754a1)
-
-3. add new ActGameplayAbility data, new montage data 
+2. add new ActGameplayAbility data, new montage data 
 
 ![image](https://github.com/user-attachments/assets/7b489cb5-a0e1-4916-9d57-6f7b10f2e22c)
 ![image](https://github.com/user-attachments/assets/a72ee412-57e8-44f4-b6d9-77a41fb0b1b4)
+
+3. Open DT_CharacterPrototype , add default skill
+
+![image](https://github.com/user-attachments/assets/5f0578e6-ef88-43fc-b90b-8637015754a1)
 
 4.Find BP_Player, Add Key input map
 
