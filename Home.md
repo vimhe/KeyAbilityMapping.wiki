@@ -31,8 +31,8 @@ Welcome to the KeyAbilityMapping wiki!
 
 # Blueprint Description
 
-Assets: Character Skelemesh,Animation,Material
-Blueprints: PlayerCharacter, GameMode , GameplayAbility, Animation Montage
-Config: Key Ability Mapping Data
-Input : Input Actions
-Map: Test Map
+* Assets: Character Skelemesh,Animation,Material
+* Blueprints: PlayerCharacter, GameMode , GameplayAbility, Animation Montage
+* Config: Key Ability Mapping Data
+* Input : Input Actions
+* Map: Test Map
